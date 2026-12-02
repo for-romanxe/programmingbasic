@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>경슐랭 학생식당 | D조 발표자료</title>
+  <meta name="description" content="경기대학교 프로그래밍기초 D조의 학식 주문 앱 발표자료와 브라우저 시연입니다.">
+  <meta property="og:title" content="경슐랭 학생식당 | D조 발표자료">
+  <meta property="og:description" content="학식 사전 주문 앱 발표자료와 라이브 시연">
+  <link rel="stylesheet" href="vendor/reveal.css">
+  <link rel="stylesheet" href="vendor/monokai.css">
+  <link rel="stylesheet" href="deck.css">
+  <script src="vendor/reveal.js" defer></script>
+  <script src="vendor/highlight.js" defer></script>
+  <script src="vendor/notes.js" defer></script>
+  <script src="deck.js" defer></script>
+</head>
+<body>
+  <main class="reveal" aria-label="경슐랭 학생식당 발표자료">
+    <div class="slides">
+      <section id="cover" class="cover">
+        <p class="label">경기대학교 프로그래밍기초 D조</p>
+        <h1>경슐랭 학생식당</h1>
+        <p class="subtitle">학식 사전 주문·픽업 시스템</p>
+        <p class="authors">정연성 · 남궁성욱 · 전승표 · 장정우</p>
+        <aside class="notes">
+          <p>약 15초. 안녕하세요. 프로그래밍기초 D조입니다. 저희는 경기대학교 학생식당에서 메뉴를 미리 주문하고, 선택한 시간에 찾아갈 수 있는 경슐랭을 만들었습니다.</p>
+        </aside>
+      </section>
+
+      <section id="problem">
+        <h2>점심시간에<br>주문 줄이 길어집니다</h2>
+        <p class="lead">학생들이 비슷한 시간에 몰리면 메뉴를 고르고 결제하는 데 시간이 걸립니다.</p>
+        <div class="comparison">
+          <div><h3>방문 전에</h3><p>메뉴와 수량을 고르고 주문을 접수합니다.</p></div>
+          <div><h3>도착하면</h3><p>예약한 시간에 식사를 받습니다.</p></div>
+        </div>
+        <aside class="notes">
+          <p>약 25초. 점심시간에 학생들이 비슷한 시간에 도착하면, 식사를 받기 전부터 메뉴 선택과 결제 단계에서 줄을 서게 됩니다. 그래서 이 두 단계를 방문 전에 처리하고, 식당이 시간대별로 받을 주문량을 관리하도록 했습니다.</p>
+          <p>혼잡 완화는 프로젝트의 목표입니다. 운영 환경에서 대기시간을 측정하면 효과를 확인할 수 있습니다.</p>
+        </aside>
+      </section>
+
+      <section id="flow">
+        <h2>메뉴 선택부터 픽업까지</h2>
+        <ol class="flow">
+          <li><strong>메뉴 담기</strong><p>매장과 메뉴를 고르고 수량을 정합니다.</p></li>
+          <li><strong>시간 선택</strong><p>주문 가능 건수가 남은 방문 시간을 고릅니다.</p></li>
+          <li><strong>주문 접수</strong><p>금액을 확인하고 무통장입금 또는 비트코인을 선택합니다.</p></li>
+          <li><strong>조회·픽업</strong><p>니모닉으로 상태를 확인하고 예약 시간에 방문합니다.</p></li>
+        </ol>
+        <aside class="notes">
+          <p>약 25초. 세 매장 중 원하는 메뉴를 담고, 주문 가능 건수가 남아 있는 시간을 고릅니다. 마감이면 다른 시간으로 바꿉니다. 결제 수단을 고르고 접수하면 받은 조회 코드로 나중에도 주문을 확인할 수 있습니다.</p>
+        </aside>
+      </section>
+
+      <section id="demo">
+        <div class="demo-layout">
+          <div class="demo-intro">
+            <div class="demo-heading">
+              <h2>앱 라이브 시연</h2>
+              <div class="demo-actions">
+                <a href="./app/#/menu" target="_blank" rel="noopener">앱 새 탭에서 열기 ↗</a>
+                <button type="button" id="restart-demo">메뉴부터 다시 시연</button>
+              </div>
+            </div>
+            <ol class="demo-steps">
+              <li>아래 앱을 스크롤해 메뉴 담기</li>
+              <li>장바구니에서 방문 시간을 골라 주문하기</li>
+              <li>입금 안내와 주문 조회 코드(니모닉) 확인</li>
+            </ol>
+            <p class="muted demo-hint">주문과 결제는 이 브라우저에서 시연합니다. 시연 후 오른쪽 아래 화살표를 누르세요.</p>
+          </div>
+          <div class="demo-device">
+            <p aria-hidden="true">경슐랭 학생식당</p>
+            <iframe hidden title="경슐랭 학생식당 앱 시연"></iframe>
+          </div>
+        </div>
+        <aside class="notes">
+          <p>약 75초. 발표 본창의 아래쪽 앱 화면에서 진행합니다.</p>
+          <ol>
+            <li>직화 제육덮밥 하나를 담고 장바구니에서 5,000원을 확인합니다.</li>
+            <li>마감 시간대를 보여주고 주문이 가능한 시간대를 선택합니다.</li>
+            <li>비트코인으로 시연 주문을 접수하고 QR, 입금 대기, 네 부분의 조회 코드를 보여줍니다.</li>
+            <li>주문 상태 확인을 누릅니다. 발표 본창의 오른쪽 아래 다음 화살표로 넘어갑니다.</li>
+          </ol>
+          <p>메뉴부터 다시 시연을 누르면 장바구니가 비워집니다. 이미 접수한 시연 주문과 차감된 잔여 건수는 이 브라우저에 남습니다.</p>
+        </aside>
+      </section>
+
+      <section id="backend">
+        <h2>주문 저장과 잔여 건수 차감</h2>
+        <dl class="architecture">
+          <div><dt>React</dt><dd>메뉴·수량·방문 시간·결제 수단을 서버에 보냅니다.</dd></div>
+          <div><dt>Python · Flask</dt><dd>수량과 마감 여부를 검증하고 서버 가격으로 합계를 계산합니다.</dd></div>
+          <div><dt>SQLite</dt><dd>주문을 저장하고 선택한 시간대의 잔여 건수를 1 줄입니다.</dd></div>
+        </dl>
+        <p class="capacity"><strong>12건 → 11건</strong><span>주문 1건이 접수됐을 때의 예시</span></p>
+        <aside class="notes">
+          <p>약 40초. 주문 저장과 잔여 건수 차감을 같은 트랜잭션에서 처리합니다. 주문 저장이 실패하면 차감도 함께 취소됩니다. 두 주문이 동시에 들어와도 잔여 한도까지만 접수합니다.</p>
+          <p>결제 상태는 서버에서 모의 결과로 갱신합니다.</p>
+        </aside>
+      </section>
+
+      <section id="code">
+        <h2>Flask 주문 API와 요청 모델</h2>
+        <div class="code-layout">
+          <figure class="code-example">
+            <figcaption><strong>Flask 주문 접수</strong> <code>app.py</code></figcaption>
+            <pre><code class="language-python" data-line-numbers="|1|3">@app.post("/api/orders")
+def order():
+    return respond(MakeOrder(db(), request.get_json()), 201)</code></pre>
+            <div class="code-explanation">
+              <p data-code-line="summary">Flask가 주문 요청을 받아 주문 처리 함수로 넘깁니다.</p>
+              <p data-code-line="1"><code>POST /api/orders</code> 요청이 오면 Flask가 <code>order()</code>를 실행합니다.</p>
+              <p data-code-line="3"><code>request.get_json()</code>으로 주문을 읽어 DB 연결과 함께 <code>MakeOrder()</code>에 넘깁니다. 접수 성공 시 HTTP 201을 반환합니다.</p>
+            </div>
+          </figure>
+          <figure class="code-example">
+            <figcaption><strong>주문 요청 모델 선언</strong> <code>order.ts</code></figcaption>
+            <pre><code class="language-typescript" data-line-numbers="|1|2|3|4">export type OrderMakingSendModel = {
+  menus: OrderMakingMenuPair[];
+  reservation: OrderMakingReservationID;
+  paymentMethod: OrderMakingPaymentMethod;
+};</code></pre>
+            <div class="code-explanation">
+              <p data-code-line="summary">앱에서 보내는 메뉴 목록, 방문 시간대 ID, 결제 수단의 형식을 정의합니다.</p>
+              <p data-code-line="1"><code>OrderMakingSendModel</code>은 앱이 서버에 보내는 주문 데이터의 타입입니다.</p>
+              <p data-code-line="2"><code>menus</code>에는 주문할 메뉴의 ID와 수량을 목록으로 담습니다.</p>
+              <p data-code-line="3"><code>reservation</code>에는 사용자가 선택한 방문 시간대의 ID를 담습니다.</p>
+              <p data-code-line="4"><code>paymentMethod</code>에는 무통장입금 또는 비트코인 중 선택한 결제 수단을 담습니다.</p>
+            </div>
+          </figure>
+        </div>
+        <aside class="notes">
+          <p>약 40초. Flask가 주문을 어떻게 받는지부터 짚고, 앱에서 보내는 데이터의 형식을 설명합니다.</p>
+          <p>다음 화살표를 누르면 왼쪽에서 <code>POST /api/orders</code>를 등록하는 줄이 강조됩니다. 한 번 더 누르면 주문 JSON과 DB 연결을 <code>OrderBackend.py</code>의 <code>MakeOrder()</code>로 넘기는 줄이 강조됩니다. 접수에 성공하면 HTTP 201을 보냅니다.</p>
+          <p>이어서 오른쪽에서 주문 요청 타입의 이름, 메뉴 ID와 수량 목록, 방문 시간대 ID, 결제 수단을 한 줄씩 짚습니다.</p>
+        </aside>
+      </section>
+
+      <section id="close">
+        <h2>로그인 없이<br>주문하고 조회합니다</h2>
+        <p class="lead">방문 시간을 고르고 주문한 뒤, 조회 코드로 상태를 확인할 수 있습니다.</p>
+        <p class="closing-thanks">감사합니다.</p>
+        <aside class="notes">
+          <p>약 20초. 경슐랭에서는 방문 시간을 미리 정하고, 로그인 없이 조회 코드로 주문을 확인합니다. 오늘은 앱으로 주문을 접수하고 조회하는 흐름을 보여드렸습니다. 감사합니다.</p>
+        </aside>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
