@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>경슐랭 학생식당 | D조 발표자료 · impress.js</title>
+  <meta name="description" content="경기대학교 프로그래밍기초 D조의 학식 주문 앱 발표자료와 브라우저 시연입니다.">
+  <meta property="og:title" content="경슐랭 학생식당 | D조 발표자료 · impress.js">
+  <meta property="og:description" content="학식 사전 주문 앱 발표자료와 라이브 시연">
+  <link rel="stylesheet" href="deck.css">
+  <script src="vendor/impress.js" defer></script>
+  <script src="deck.js" defer></script>
+</head>
+<body>
+  <main id="impress" aria-label="경슐랭 학생식당 발표자료"
+    data-width="1280" data-height="810" data-max-scale="1.6" data-min-scale="0"
+    data-transition-duration="850">
+
+    <section class="step panel cover" id="cover" data-x="-1950" data-y="-390">
+      <div>
+        <p class="label">경기대학교 프로그래밍기초 D조</p>
+        <h1>경슐랭<br>학생식당</h1>
+        <p class="lead">학식 사전 주문·픽업 시스템</p>
+        <p class="authors">정연성 · 남궁성욱 · 전승표 · 장정우</p>
+      </div>
+      <div class="ticket" aria-label="예시 주문표, 11시 30분 방문">
+        <div class="ticket-head"><span>경슐랭</span><span>픽업 주문표</span></div>
+        <div class="ticket-time"><span>방문 시간</span><strong>11:30</strong></div>
+        <div class="ticket-item"><span>직화 제육덮밥 × 1</span><strong>5,000원</strong></div>
+        <div class="ticket-end"><span>시연용 주문 예시</span><span class="barcode" aria-hidden="true"></span></div>
+      </div>
+      <aside class="notes" hidden>
+        <h2>표지 · 약 15초</h2>
+        <p>안녕하세요. 프로그래밍기초 D조입니다. 저희는 경기대학교 학생식당에서 메뉴를 미리 주문하고, 선택한 시간에 찾아갈 수 있는 경슐랭을 만들었습니다.</p>
+      </aside>
+    </section>
+
+    <section class="step panel problem" id="problem" data-x="-650" data-y="-390" data-rotate="-4">
+      <p class="label">문제 배경</p>
+      <h2>점심시간에<br>주문 줄이 길어집니다</h2>
+      <p class="lead">학생들이 비슷한 시간에 몰려 메뉴를 고르고 결제할 때까지 기다립니다.</p>
+      <ul class="problem-points">
+        <li><strong>출발 전에</strong><span>메뉴와 수량을 고르고 주문을 접수합니다.</span></li>
+        <li><strong>도착 시간에</strong><span>미리 선택한 시간에 식사를 받습니다.</span></li>
+      </ul>
+      <aside class="notes" hidden>
+        <h2>문제 배경 · 약 25초</h2>
+        <p>점심시간에 학생들이 비슷한 시간에 도착하면, 식사를 받기 전부터 메뉴 선택과 결제 단계에서 줄을 서게 됩니다. 그래서 이 두 단계를 방문 전에 처리하고, 식당이 시간대별로 받을 주문량을 관리하도록 했습니다.</p>
+        <p>혼잡 완화는 프로젝트의 목표입니다. 실제 대기시간 감소 수치는 측정하지 않았습니다.</p>
+      </aside>
+    </section>
+
+    <section class="step panel flow" id="flow" data-x="650" data-y="-390" data-rotate="3">
+      <p class="label">이용 흐름</p>
+      <h2>메뉴 선택부터 픽업까지</h2>
+      <ol class="flow-list">
+        <li><span aria-hidden="true">01</span><strong>메뉴 담기</strong><p>매장별 메뉴와 가격을 보고 수량을 정합니다.</p></li>
+        <li><span aria-hidden="true">02</span><strong>시간 선택</strong><p>주문 가능 건수가 남아 있는 방문 시간을 고릅니다.</p></li>
+        <li><span aria-hidden="true">03</span><strong>주문 접수</strong><p>금액을 확인하고 무통장입금 또는 비트코인을 선택합니다.</p></li>
+        <li><span aria-hidden="true">04</span><strong>조회·픽업</strong><p>조회 코드로 주문 상태를 확인하고 예약 시간에 방문합니다.</p></li>
+      </ol>
+      <aside class="notes" hidden>
+        <h2>이용 흐름 · 약 25초</h2>
+        <p>세 매장 중 원하는 메뉴를 담고, 주문 가능 건수가 남아 있는 시간을 고릅니다. 마감이면 다른 시간으로 바꿉니다. 결제 수단을 고르고 접수하면 받은 조회 코드로 나중에도 주문을 확인할 수 있습니다.</p>
+      </aside>
+    </section>
+
+    <section class="step panel demo" id="demo" data-x="1950" data-y="-390">
+      <div class="demo-copy">
+        <p class="label">라이브 시연</p>
+        <h2>직접 주문해<br>보겠습니다</h2>
+        <ol>
+          <li>오른쪽 화면을 스크롤해 메뉴를 담고<br>장바구니를 엽니다.</li>
+          <li>방문 시간을 선택하고 주문을 접수합니다.</li>
+          <li>입금 안내와 네 부분으로 된<br>주문 조회 코드(니모닉)를 확인합니다.</li>
+        </ol>
+        <p class="demo-note">주문과 결제는 이 브라우저에서 시연합니다.</p>
+        <div class="demo-actions">
+          <a class="action" href="../app/#/menu" target="_blank" rel="noopener">앱을 새 탭에서 열기 ↗</a>
+          <button class="action secondary" id="restart-demo" type="button">메뉴부터 다시 시연</button>
+        </div>
+      </div>
+      <div class="demo-device">
+        <p aria-hidden="true">경슐랭 학생식당</p>
+        <iframe hidden data-src="../app/#/menu" title="경슐랭 학생식당 앱 시연"></iframe>
+      </div>
+      <aside class="notes" hidden>
+        <h2>라이브 시연 · 약 75초</h2>
+        <ol>
+          <li>발표 본창의 오른쪽 화면에서 직화 제육덮밥 하나를 담습니다. 장바구니에서 합계 5,000원을 보여줍니다.</li>
+          <li>마감된 시간은 선택할 수 없다는 점을 보여주고, 잔여 주문이 있는 시간대를 선택합니다. 방금 선택한 시간과 잔여 건수를 기억합니다.</li>
+          <li>비트코인을 선택해 주문을 접수하고 QR, 입금 대기, 네 부분의 주문 조회 코드를 보여줍니다. 송금은 시연하지 않습니다.</li>
+          <li>주문 상태 확인을 누르고, 로그인 없이 주문과 방문 시간을 확인합니다. 발표 본창의 하단 다음 버튼으로 넘어갑니다.</li>
+        </ol>
+        <p>다시 연습할 때는 메뉴부터 다시 시연을 누릅니다. 이미 접수한 시연 주문과 잔여 건수는 이 브라우저에 남습니다.</p>
+      </aside>
+    </section>
+
+    <section class="step panel backend" id="backend" data-x="1300" data-y="390" data-rotate="-3">
+      <p class="label">서버·데이터 설계</p>
+      <h2>주문을 저장하는 순간,<br>시간대 잔여 건수를 줄입니다</h2>
+      <div class="architecture" aria-label="프론트엔드, 주문 백엔드, 데이터베이스 구성">
+        <div><strong>React 화면</strong><span>메뉴·수량·방문 시간·결제 수단 선택</span></div>
+        <div><strong>Python · Flask</strong><span>수량·마감 검증, 서버 가격으로 합계 계산</span></div>
+        <div><strong>SQLite</strong><span>주문 저장과 시간대 잔여 건수 1 감소</span></div>
+      </div>
+      <ul class="backend-notes">
+        <li><code>MakeOrder()</code>가 두 DB 변경을 한 트랜잭션으로 처리합니다.</li>
+        <li><code>CheckOrder()</code>가 니모닉으로 주문과 결제 상태를 조회합니다.</li>
+      </ul>
+      <p class="capacity-example"><strong>잔여 건수 예시</strong> 주문 1건이 접수되면 <b>12건 → 11건</b></p>
+      <aside class="notes" hidden>
+        <h2>서버·데이터 설계 · 약 40초</h2>
+        <p>프론트엔드는 메뉴 ID, 수량, 방문 시간대 ID와 결제 수단을 보냅니다. 서버가 DB에 저장된 가격으로 금액을 다시 계산하고, 해당 시간의 주문 가능 건수를 확인합니다.</p>
+        <p>주문 가능 건수가 1건 남았을 때 두 주문이 동시에 들어오면, 잔여 건수가 남아 있는 첫 주문만 접수됩니다. 주문 저장 중 오류가 나면 잔여 건수 차감도 함께 취소됩니다.</p>
+        <p>비트코인과 무통장입금은 모의 결제로 시연합니다. 질문이 나오면 결제 상태 갱신은 서버 내부 명령에서 확인할 수 있다고 설명합니다.</p>
+      </aside>
+    </section>
+
+    <section class="step panel code-slide" id="code" data-x="0" data-y="390">
+      <p class="label">주요 함수</p>
+      <h2>Flask 주문 API와 요청 모델</h2>
+      <div class="code-layout">
+        <figure class="code-example">
+          <figcaption><strong>Flask 주문 접수</strong> <code>app.py</code></figcaption>
+          <pre><code><mark>@app.post("/api/orders")</mark>
+def order():
+    return respond(<mark>MakeOrder</mark>(db(), request.get_json()), 201)</code></pre>
+          <p>주문 JSON을 읽어 <code>OrderBackend.py</code>의 <code>MakeOrder()</code>에 넘깁니다.</p>
+        </figure>
+        <figure class="code-example">
+          <figcaption><strong>주문 요청 모델 선언</strong> <code>order.ts</code></figcaption>
+          <pre><code>export type <mark>OrderMakingSendModel</mark> = {
+  menus: OrderMakingMenuPair[];
+  reservation: OrderMakingReservationID;
+  paymentMethod: OrderMakingPaymentMethod;
+};</code></pre>
+          <p>앱에서 보내는 메뉴 목록, 방문 시간대 ID, 결제 수단의 형식을 정의합니다.</p>
+        </figure>
+      </div>
+      <aside class="notes" hidden>
+        <h2>Flask 주문 API와 요청 모델 · 약 40초</h2>
+        <p>앱은 오른쪽 TypeScript 모델에 맞춰 주문 데이터를 만듭니다. <code>menus</code>에는 메뉴 ID와 수량의 목록, <code>reservation</code>에는 방문 시간대 ID, <code>paymentMethod</code>에는 결제 수단 정보가 들어갑니다.</p>
+        <p>왼쪽 <code>app.py</code>는 <code>POST /api/orders</code>를 받으면 <code>request.get_json()</code>으로 주문을 읽습니다. 이어서 DB 연결과 주문 데이터를 <code>OrderBackend.py</code>의 <code>MakeOrder()</code>로 넘깁니다. 서버는 입력을 검사하고 접수 성공 시 HTTP 201을 보냅니다.</p>
+      </aside>
+    </section>
+
+    <section class="step panel close" id="close" data-x="-1300" data-y="390" data-rotate="4">
+      <div>
+        <p class="label">구현 결과</p>
+        <h2>로그인 없이<br>주문부터<br>상태 확인까지</h2>
+        <p class="closing-note">주문 접수 시 조회 코드를 발급하고,<br>무통장입금과 비트코인 안내를 표시합니다.<br>결제 상태는 모의로 갱신합니다.</p>
+        <p class="closing-thanks">감사합니다.</p>
+      </div>
+      <aside class="notes" hidden>
+        <h2>구현 결과 · 약 20초</h2>
+        <p>경슐랭은 미리 주문할 방문 시간을 정하고, 로그인 없이 조회 코드로 주문을 확인할 수 있습니다. 오늘은 앱으로 주문을 접수하고 조회하는 흐름을 보여드렸습니다. 감사합니다.</p>
+      </aside>
+    </section>
+
+    <section class="step" id="overview" data-x="0" data-y="-100" data-scale="4.3">
+      <div class="overview-content">
+        <h2>발표 전체 보기</h2>
+        <nav class="slide-map" aria-label="슬라이드 선택">
+          <a href="#cover" aria-label="표지"></a>
+          <a href="#problem" aria-label="문제 배경"></a>
+          <a href="#flow" aria-label="이용 흐름"></a>
+          <a href="#demo" aria-label="라이브 시연"></a>
+          <a href="#backend" aria-label="서버와 데이터 설계"></a>
+          <a href="#code" aria-label="Flask 주문 API와 요청 모델"></a>
+          <a href="#close" aria-label="구현 결과"></a>
+        </nav>
+      </div>
+      <aside class="notes" hidden>
+        <h2>전체 보기</h2>
+        <p>질문이 들어오면 발표 본창에서 해당 슬라이드를 눌러 바로 이동합니다.</p>
+      </aside>
+    </section>
+  </main>
+
+  <nav class="controls" aria-label="발표 조작">
+    <a href="#overview">전체 보기</a>
+    <button type="button" id="speaker">발표자 보기</button>
+    <button type="button" id="previous" aria-label="이전 슬라이드">‹</button>
+    <output id="position" aria-live="polite"></output>
+    <button type="button" id="next" aria-label="다음 슬라이드">›</button>
+  </nav>
+</body>
+</html>
